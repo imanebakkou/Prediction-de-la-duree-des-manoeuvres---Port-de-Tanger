@@ -1,0 +1,9 @@
+{
+  "baseline_cv_r2_mean": 0.7789065916653708,
+  "baseline_cv_r2_std": 0.0038417694917146903,
+  "baseline_params": {
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "max_depth": 6
+  }
+}
