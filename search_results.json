@@ -1,0 +1,14 @@
+{
+  "best_params": {
+    "colsample_bytree": 0.7246844304357644,
+    "gamma": 1.5602040635334324,
+    "learning_rate": 0.14574336424895432,
+    "max_depth": 8,
+    "min_child_weight": 13,
+    "n_estimators": 601,
+    "reg_alpha": 2.3253984700833437,
+    "reg_lambda": 3.3184968246925672,
+    "subsample": 0.9579309401710595
+  },
+  "best_cv_r2": 0.7941032628186976
+}
