@@ -23,9 +23,18 @@ st.set_page_config(page_title="Duree de manoeuvre - Port de Tanger", page_icon="
 
 @st.cache_resource
 def load_model_and_metadata():
+
+    if not os.path.exists(MODEL_PATH):
+        import gdown
+
+        url = "https://drive.google.com/uc?id=1A8v-nbcarQi-RxPMyjHDD9aZFCrVHGeu"
+        gdown.download(url, MODEL_PATH, quiet=False)
+
     model = joblib.load(MODEL_PATH)
+
     with open(METADATA_PATH, encoding="utf-8") as f:
         metadata = json.load(f)
+
     return model, metadata
 
 
