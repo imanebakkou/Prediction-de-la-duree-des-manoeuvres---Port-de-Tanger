@@ -15,7 +15,7 @@ import pandas as pd
 import streamlit as st
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL_PATH = os.path.join(HERE, "outputs", "xgboost_duree_manoeuvre_tanger.pkl")
+MODEL_PATH = os.path.join(HERE, "xgboost_duree_manoeuvre_tanger.pkl")
 METADATA_PATH = os.path.join(HERE, "feature_metadata.json")
 
 st.set_page_config(page_title="Duree de manoeuvre - Port de Tanger", page_icon="🚢", layout="wide")
